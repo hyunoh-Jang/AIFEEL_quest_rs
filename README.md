@@ -1,6 +1,3 @@
-# AIFEEL_quest_rs
-
-
 # AIFFEL_quest_rs
 
 AIFFEL AI Researcher 20기 교육 과정에서 수행하는
